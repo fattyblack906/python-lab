@@ -1,11 +1,14 @@
 """Main module for Python Lab project."""
 
-from utils import square, is_even, celsius_to_fahrenheit
+from utils import square, is_even, celsius_to_fahrenheit, greet
 
 
 def main():
     """Main program that processes user input and displays results."""
-    print("Welcome to Python Lab!")
+    # Get user name for greeting
+    name = input("What's your name? ")
+    print(greet(name))
+    print()
     print("-" * 50)
     
     try:
